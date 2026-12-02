@@ -34,8 +34,11 @@ O(n log n) merge resolves overlaps by score then span length.
 ```python
 from naqaab.analyzer import Analyzer
 
-Analyzer().analyze("Aadhaar 2345 6789 0124, call +91 98765 43210",
-                   allow_list=["support@acme.com"], deny_list=["Project Falcon"])
+Analyzer().analyze(
+    "Aadhaar 2345 6789 0124, call +91 98765 43210",
+    allow_list=["support@acme.com"],
+    deny_list=["Project Falcon"],
+)
 ```
 
 ## Development
